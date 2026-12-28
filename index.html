@@ -1,0 +1,761 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>R Nandeesh | Developer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <div class="target-cursor" aria-hidden="true">
+    <span class="target-cursor__corner"></span>
+    <span class="target-cursor__corner"></span>
+    <span class="target-cursor__corner"></span>
+    <span class="target-cursor__corner"></span>
+    <span class="target-cursor__dot"></span>
+    <span class="target-cursor__label"></span>
+  </div>
+
+  <div class="loader" role="progressbar" aria-label="Loading portfolio" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+    <div class="loader-frame">
+      <div class="loader-headings" aria-hidden="true">
+        <span>MIN&nbsp; 0</span>
+        <span>LOAD</span>
+        <span>MAX&nbsp; 100</span>
+      </div>
+      <div class="loader-gauge">
+        <svg viewBox="0 0 640 390" aria-hidden="true">
+          <path class="loader-guide" d="M54 310 A266 266 0 0 1 586 310"/>
+          <path class="loader-gauge-track" d="M82 310 A238 238 0 0 1 558 310"/>
+          <path class="loader-gauge-progress" d="M82 310 A238 238 0 0 1 558 310"/>
+          <path class="loader-inner-guide" d="M175 310 A145 145 0 0 1 465 310"/>
+          <g class="loader-tick-marks"></g>
+          <g class="loader-scale-labels">
+            <text x="133" y="319">0</text>
+            <text x="166" y="225">17</text>
+            <text x="241" y="159">33</text>
+            <text x="320" y="136">50</text>
+            <text x="399" y="159">67</text>
+            <text x="474" y="225">83</text>
+            <text x="507" y="319">100</text>
+          </g>
+          <g class="loader-needle" transform="rotate(180 320 310)">
+            <path d="M320 304 L558 310 L320 316 Z"/>
+            <circle class="loader-needle-tip" cx="554" cy="310" r="4"/>
+          </g>
+          <ellipse class="loader-shadow" cx="320" cy="324" rx="39" ry="7"/>
+          <circle class="loader-needle-hub" cx="320" cy="310" r="20"/>
+          <circle class="loader-needle-core" cx="320" cy="310" r="5"/>
+        </svg>
+        <div class="loader-readout" aria-hidden="true">
+          <span class="loader-value">00</span><span class="loader-percent">%</span>
+        </div>
+      </div>
+       
+      <p class="loader-caption">BUILDING DIGITAL EXPERIENCES</p>
+    </div>
+  </div>
+
+  <header class="navbar">
+    <a href="#home" class="logo" aria-label="R Nandeesh — home">
+      <span class="hero-brand-mark" aria-hidden="true">✦</span>
+      <span class="logo-type">R Nandeesh</span>
+    </a>
+
+    <nav class="nav-links" id="primary-navigation">
+       <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+      <a href="#process">Services</a>
+      <a href="#skills">Skills</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a class="nav-button hero-nav-cta" href="#contact">Let’s Talk <span aria-hidden="true">↗</span></a>
+
+    <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+      <span class="theme-icon" aria-hidden="true">☾</span>
+    </button>
+
+    <button class="nav-more-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-navigation">☰</button>
+  </header>
+
+  <main id="main-content">
+
+    <!-- HERO -->
+    <section class="hero section" id="home">
+
+      <div class="hero-content">
+        <div class="hero-meta">
+          <div class="eyebrow">
+            <span></span> BUILD <b>·</b> DESIGN <b>·</b> GROW
+          </div>
+          <span class="hero-edition">PORTFOLIO — 2026</span>
+        </div>
+
+        <h1 class="hero-title">
+          <span class="hero-title-rest">Turn Your Ideas<br>Into <em>Reality.</em></span>
+        </h1>
+
+        <p class="hero-intro">
+          Premium websites, powerful apps &amp; digital solutions
+        </p>
+
+        <p class="hero-description">
+          for a smarter tomorrow.
+        </p>
+
+        <div class="hero-art" aria-hidden="true">
+          <span class="hero-art-note hero-art-note-left">IDEAS<br>THAT MAKE<br>AN IMPACT</span>
+          <span class="hero-art-note hero-art-note-right">INNOVATION<br>CREATIVITY<br>PERFORMANCE</span>
+        
+          <svg class="hero-lines" viewBox="0 0 1200 360" fill="none" aria-hidden="true">
+            <path d="M25 242C145 70 274 82 398 177C482 241 541 268 628 217C729 157 787 73 908 96C1027 119 1080 205 1175 183"/>
+            <path d="M40 107C155 225 270 287 414 243C527 208 590 96 731 104C888 113 963 280 1162 274"/>
+            <path d="M600 33V327M34 306H1166"/>
+            <path d="M600 137V223M557 180H643M570 150L630 210M630 150L570 210"/>
+            <path d="M41 78V102M29 90H53M1147 79V103M1135 91H1159M600 288V312M588 300H612"/>
+            <circle cx="600" cy="180" r="4"/>
+          </svg>
+          <img src="assets/Futuristic Hands Reaching Connection.png" alt="Futuristic hands reaching connection">
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO SNAPSHOT -->
+    <section class="section snapshot-section" aria-label="Portfolio snapshot">
+      <div class="snapshot-item">
+        <strong data-count="4" aria-label="4 focus areas">00</strong>
+        <span>FOCUS AREAS</span>
+      </div>
+      <div class="snapshot-item">
+        <strong data-count="3" aria-label="3 featured projects">00</strong>
+        <span>FEATURED PROJECTS</span>
+      </div>
+      <div class="snapshot-item">
+        <strong data-count="6" aria-label="6 skill areas">00</strong>
+        <span>SKILL AREAS</span>
+      </div>
+      <p>Curious by nature.<br><b>Always building.</b></p>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about-section" id="about">
+      <div class="about-heading">
+      
+        <h2><span>Designing experiences</span><br>that solve real problems.</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-profile">
+          <div class="about-photo">
+            <img src="assets/logo.jpeg" alt="R Nandeesh portrait">
+          </div>
+
+          <div class="about-profile-meta">
+            <div>
+              <h3>R Nandeesh</h3>
+              <p>Developer &amp; UI Designer</p>
+            </div>
+            <div class="about-socials" aria-label="Social links">
+              <a href="https://github.com/ak-nandysh-25" target="_blank" rel="noreferrer" aria-label="GitHub">G</a>
+              <a href="https://www.linkedin.com/in/r-nandeesh/" target="_blank" rel="noreferrer" aria-label="LinkedIn">in</a>
+              <a href="mailto:konandysh25@gmail.com" aria-label="Email">@</a>
+            </div>
+          </div>
+
+          <div class="work-history">
+            <h3>My work history</h3>
+            <div class="work-history-card">
+              <div>
+                <strong>R Nandeesh</strong>
+                <p>Full-stack Developer</p>
+              </div>
+              <span>2025-2026</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-copy">
+          <div class="about-story">
+            <p><strong>I love turning ideas into something real through design.</strong> What started as a curiosity for the web turned into a passion for building useful digital experiences that look great and feel natural.</p>
+            <p><strong>I focus on creating interfaces that serve a real purpose</strong> - making sure they're not just polished, but actually solve problems. Whether I'm designing a web app or building an interface, my goal is to make something clear and easy to use.</p>
+            <p><strong>I care about the small details.</strong> I believe thoughtful attention to detail helps me build strong relationships with clients and put the same care into every project that I would want for myself.</p>
+          </div>
+
+          <div class="about-signature" aria-label="R Nandeesh signature">R. Nandeesh</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section projects-section" id="projects">
+
+      <div class="section-heading">
+        <div>
+          <p class="section-label"><i></i> SELECTED WORK</p>
+          <h2>Take a look at<br><span>our recent projects.</span></h2>
+        </div>
+        <p class="heading-note">DESIGN, BUILD &amp; SHIP</p>
+      </div>
+
+      <div class="project-showcase" aria-label="Recent projects">
+        <div class="project-feature" aria-live="polite">
+          <article class="project-feature-panel active" data-project-panel="stockerz">
+            <span class="project-feature-label">Featured / 01</span>
+            <div class="project-device project-device-dashboard">
+              <div class="project-device-bar"><i></i><i></i><i></i><span>STOCKERZ RO</span></div>
+              <div class="project-device-screen">
+                <aside><strong>SR</strong><span></span><span></span><span></span><span></span></aside>
+                <main>
+                  <small>SHOP OVERVIEW</small>
+                  <h3>Business Dashboard</h3>
+                  <div class="project-device-stats"><i><b>128</b><small>Products</small></i><i><b>42</b><small>Orders</small></i><i><b>18</b><small>Services</small></i></div>
+                  <div class="project-device-chart"></div>
+                </main>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-feature-panel" data-project-panel="multimind">
+            <span class="project-feature-label">Featured / 02</span>
+            <div class="project-device project-device-ai">
+              <div class="project-device-bar"><i></i><i></i><i></i><span>MULTIMIND.AI</span></div>
+              <div class="ai-feature-screen">
+                <aside><strong>MI</strong><span>AI Chat</span><span>Code</span><span>Docs</span></aside>
+                <main><small>UNIFIED AI WORKSPACE</small><h3>Ask. Create.<br><span>Build.</span></h3><div class="ai-feature-prompt">How can I help you today?</div></main>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-feature-panel" data-project-panel="campus">
+            <span class="project-feature-label">Featured / 03</span>
+            <div class="project-device project-device-campus">
+              <div class="project-device-bar"><i></i><i></i><i></i><span>CAMPUS SKILL HUB</span></div>
+              <div class="campus-feature-screen">
+                <small>STUDENT COMMUNITY</small>
+                <h3>Skills connect.<br><span>People grow.</span></h3>
+                <div class="campus-feature-orb"></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-feature-panel" data-project-panel="noa">
+            <span class="project-feature-label">Featured / 04</span>
+            <div class="project-device project-device-noa">
+              <div class="project-device-bar"><i></i><i></i><i></i><span>NAMMA OORU AUTO</span></div>
+              <div class="noa-feature-screen">
+                <small>LIVE RIDES</small>
+                <h3>Book an auto.<br><span>Track in real time.</span></h3>
+                <div class="noa-route"><i></i><b></b><i></i></div>
+                <div class="noa-status">Driver arriving · 4 min</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-feature-panel" data-project-panel="growthgrid">
+            <span class="project-feature-label">Featured / 05</span>
+            <div class="project-device project-device-growth">
+              <div class="project-device-bar"><i></i><i></i><i></i><span>GROWTHGRID / ADPARTNER AI</span></div>
+              <div class="growth-feature-screen">
+                <aside><strong>GG</strong><span>Campaign</span><span>Content</span><span>Analytics</span></aside>
+                <main><small>AI MARKETING</small><h3>Campaign insights</h3><div class="growth-chart"><i></i><i></i><i></i><i></i><i></i></div><div class="growth-metric"><b>+38%</b><span>Growth</span></div></main>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="project-list">
+          <button class="project-list-item active" type="button" data-project="stockerz" aria-expanded="true">
+            <span class="project-list-number">01</span>
+            <span class="project-list-copy">
+              <small>FULL-STACK SaaS APPLICATION</small>
+              <strong>STOCKERZ RO</strong>
+              <span class="project-list-description">A smart RO shop management platform for inventory, sales, customer management, service bookings, analytics and WhatsApp automation.</span>
+              <span class="project-list-stack">React · Node.js · Express.js · PostgreSQL · Prisma · JWT</span>
+              <span class="project-list-highlight">Business management and automation</span>
+            </span>
+            <span class="project-list-arrow" aria-hidden="true">↗</span>
+          </button>
+
+          <button class="project-list-item" type="button" data-project="multimind" aria-expanded="false">
+            <span class="project-list-number">02</span>
+            <span class="project-list-copy">
+              <small>AI PLATFORM</small>
+              <strong>MULTIMIND.AI</strong>
+              <span class="project-list-description">A unified AI workspace bringing AI chat, coding assistance, document analysis and content generation into one platform.</span>
+              <span class="project-list-stack">React · TypeScript · Node.js · AI APIs</span>
+              <span class="project-list-highlight">Multi-AI integration</span>
+            </span>
+            <span class="project-list-arrow" aria-hidden="true">↗</span>
+          </button>
+
+          <button class="project-list-item" type="button" data-project="campus" aria-expanded="false">
+            <span class="project-list-number">03</span>
+            <span class="project-list-copy">
+              <small>EDTECH / COMMUNITY PLATFORM</small>
+              <strong>CAMPUS SKILL HUB</strong>
+              <span class="project-list-description">A college-based skill-sharing platform connecting students through skill exchange, college verification, reputation and collaboration.</span>
+              <span class="project-list-stack">HTML · CSS · JavaScript · React · Node.js</span>
+              <span class="project-list-highlight">Student community ecosystem</span>
+            </span>
+            <span class="project-list-arrow" aria-hidden="true">↗</span>
+          </button>
+
+          <button class="project-list-item" type="button" data-project="noa" aria-expanded="false">
+            <span class="project-list-number">04</span>
+            <span class="project-list-copy">
+              <small>TRANSPORTATION PLATFORM</small>
+              <strong>NAMMA OORU AUTO (NOA)</strong>
+              <span class="project-list-description">A local auto-booking platform with passenger, driver and admin interfaces, booking management and real-time ride status.</span>
+              <span class="project-list-stack">React · Node.js · PostgreSQL · WebSockets · Maps API</span>
+              <span class="project-list-highlight">Real-time booking ecosystem</span>
+            </span>
+            <span class="project-list-arrow" aria-hidden="true">↗</span>
+          </button>
+
+          <button class="project-list-item" type="button" data-project="growthgrid" aria-expanded="false">
+            <span class="project-list-number">05</span>
+            <span class="project-list-copy">
+              <small>AI MARKETING PLATFORM</small>
+              <strong>GROWTHGRID / ADPARTNER AI</strong>
+              <span class="project-list-description">An intelligent marketing platform for campaign management, content generation, marketing analytics and business insights.</span>
+              <span class="project-list-stack">React · Node.js · AI APIs · Analytics</span>
+              <span class="project-list-highlight">AI-powered marketing automation</span>
+            </span>
+            <span class="project-list-arrow" aria-hidden="true">↗</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <dialog class="project-dialog" aria-labelledby="project-dialog-title">
+      <button class="dialog-close" type="button" aria-label="Close project details" autofocus>×</button>
+      <p class="dialog-category"></p>
+      <h2 id="project-dialog-title"></h2>
+      <p class="dialog-description"></p>
+      <div class="dialog-stack"></div>
+      <p class="dialog-note">Selected work · project overview</p>
+    </dialog>
+
+    <!-- PROCESS -->
+    <section class="section process-section" id="process">
+      <div class="section-heading">
+        <div>
+          <p class="section-label"><i></i> MY APPROACH</p>
+          <h2>From first thought<br><span>to finished detail.</span></h2>
+        </div>
+        <p class="heading-note">A SIMPLE, THOUGHTFUL PROCESS</p>
+      </div>
+
+      <div class="process-grid">
+        <article class="process-card" data-tilt>
+          <span class="process-number">01</span>
+          <div class="process-icon">⌕</div>
+          <h3>Explore</h3>
+          <p>Understand the goal, the people it serves and what a successful outcome should feel like.</p>
+          <span class="process-caption">ASK · LISTEN · PLAN</span>
+        </article>
+        <article class="process-card" data-tilt>
+          <span class="process-number">02</span>
+          <div class="process-icon">◇</div>
+          <h3>Design</h3>
+          <p>Shape the ideas into a clear visual direction, with usability guiding every decision.</p>
+          <span class="process-caption">SKETCH · REFINE · ALIGN</span>
+        </article>
+        <article class="process-card" data-tilt>
+          <span class="process-number">03</span>
+          <div class="process-icon">↗</div>
+          <h3>Build</h3>
+          <p>Bring the experience to life with responsive code, careful details and room to improve.</p>
+          <span class="process-caption">CODE · TEST · ITERATE</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section education-section" id="education">
+      <div class="education-heading">
+        <p class="section-label"><i></i> EDUCATION</p>
+        <h2>My learning<br><span>journey.</span></h2>
+        <p>Building a strong foundation through formal study and hands-on learning.</p>
+      </div>
+
+      <div class="education-list">
+        <article class="education-card">
+          <span class="education-index">01</span>
+          <div>
+            <small>2025 — PRESENT</small>
+            <h3>B.Tech Information Technology</h3>
+            <p>Currently pursuing undergraduate engineering studies and exploring software development.</p>
+          </div>
+          <span class="education-status">Present</span>
+        </article>
+
+        <article class="education-card">
+          <span class="education-index">02</span>
+          <div>
+            <small>CONTINUOUS LEARNING</small>
+            <h3>Frontend Development</h3>
+            <p>Learning HTML, CSS, JavaScript, Angular and modern web development practices.</p>
+          </div>
+          <span class="education-status">Growing</span>
+        </article>
+
+        <article class="education-card">
+          <span class="education-index">03</span>
+          <div>
+            <small>PROJECT-BASED LEARNING</small>
+            <h3>Backend &amp; Database</h3>
+            <p>Building practical experience with Node.js, Express, APIs and PostgreSQL.</p>
+          </div>
+          <span class="education-status">Exploring</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section skills-section" id="skills">
+      <div class="skills-heading">
+        <div>
+          <p class="section-label"><i></i> SKILLS &amp; TECHNOLOGIES</p>
+          <h2>Tools I use to<br><span>create things.</span></h2>
+        </div>
+        <p class="skills-note">A practical mix of design, frontend and backend tools.</p>
+      </div>
+
+      <div class="workflow-canvas" aria-label="R Nandeesh skills workflow">
+        <div class="workflow-toolbar">
+          <span><i></i> LIVE SKILL MAP</span>
+          <button class="workflow-reset" type="button" aria-label="Reset skill map">Reset view <span aria-hidden="true">↻</span></button>
+        </div>
+        <svg class="workflow-lines" viewBox="0 0 780 540" fill="none" aria-hidden="true">
+          <path d="M390 74V112" class="workflow-line"/>
+          <path d="M390 178V224C390 248 390 254 390 278" class="workflow-line"/>
+          <path d="M390 278C390 298 322 302 322 326" class="workflow-line"/>
+          <path d="M390 278C390 298 458 302 458 326" class="workflow-line"/>
+          <path d="M458 394V434" class="workflow-line"/>
+          <path d="M322 394C322 430 248 430 248 470" class="workflow-line workflow-line-dashed"/>
+          <circle cx="390" cy="278" r="5" class="workflow-dot"/>
+        </svg>
+
+        <article class="workflow-node workflow-client" data-node>
+          <span class="workflow-node-symbol">RN</span>
+          <div><small>Developer</small><strong>R Nandeesh</strong></div>
+          <span class="workflow-date">2025 — Present</span>
+        </article>
+
+        <article class="workflow-node workflow-task" data-node>
+          <div>
+            <small>CORE WORKFLOW</small>
+            <h3>Full-stack Development</h3>
+            <p>Frontend · Backend · UI Design</p>
+          </div>
+          <div class="workflow-mini-stack" aria-label="Core tools">
+            <span style="--mini:#E34F26">H5</span>
+            <span style="--mini:#149ECA">⚛</span>
+            <span style="--mini:#339933">N</span>
+            <span style="--mini:#00758F">DB</span>
+          </div>
+        </article>
+
+        <article class="workflow-node workflow-notes" data-node>
+          <span class="workflow-node-symbol workflow-node-symbol-muted">◎</span>
+          <div><strong>Project Notes</strong><small>Updated 2026</small></div>
+        </article>
+
+        <article class="workflow-node workflow-subtasks" data-node>
+          <small>LEARNING PATH</small>
+          <strong>Skills &amp; Experience</strong>
+        </article>
+
+        <article class="workflow-node workflow-subtask-one" data-node>
+          <div class="workflow-check" aria-hidden="true">✓</div>
+          <div>
+            <small>SUBTASK 01</small>
+            <strong>Design Interfaces</strong>
+            <p>Wireframes · Components · Handoff</p>
+          </div>
+        </article>
+
+        <article class="workflow-node workflow-role" data-node>
+          <span>DEVELOPER</span>
+        </article>
+
+        <article class="workflow-node workflow-pm" data-node>
+          <div class="workflow-avatar">RN</div>
+          <div><small>ROLE</small><strong>Frontend</strong><p>HTML · CSS · JavaScript · Angular · React</p></div>
+        </article>
+
+        <article class="workflow-node workflow-ux" data-node>
+          <div class="workflow-avatar workflow-avatar-alt">UX</div>
+          <div><small>ROLE</small><strong>Backend &amp; Data</strong><p>Node.js · Express · SQL · MongoDB</p></div>
+        </article>
+      </div>
+
+      <section class="tech-strip" aria-label="Technology stack">
+        <div class="tech-marquee" aria-label="Technology stack">
+          <div class="tech-row" aria-label="Frontend, design and backend technologies">
+            <div class="tech-track" data-tech-row="0"></div>
+          </div>
+          <div class="tech-row tech-row-reverse" aria-label="Cloud, DevOps and AI technologies">
+            <div class="tech-track" data-tech-row="1"></div>
+          </div>
+        </div>
+      </section>
+
+      <div class="stack-drop">
+        <div class="stack-drop-heading">
+          <div>
+            <p class="section-label"><i></i> THE TOOLKIT</p>
+            <h3>Ideas in motion.</h3>
+            <p>Every tool in the stack, ready to build something useful.</p>
+          </div>
+          <button class="stack-drop-button" type="button">Drop the stack <span aria-hidden="true">↘</span></button>
+        </div>
+        <div class="physics-dropbox" aria-label="All 28 technologies" aria-live="polite">
+          <div class="physics-stage"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section class="section pricing-section" id="pricing">
+      <div class="pricing-header">
+        <h2><span>Simple pricing.</span><br>Standout designs.</h2>
+        <p><strong>Clear costs, no hidden fees.</strong><br>Select from monthly subscriptions<br>or individual project rates.</p>
+      </div>
+
+      <div class="pricing-steps" aria-label="How pricing works">
+        <article>
+          <h3><span aria-hidden="true">↻</span> Subscribe</h3>
+          <p>Subscribe via card and start<br>requesting work through a simple board.</p>
+        </article>
+        <article>
+          <h3><span aria-hidden="true">▰</span> Request</h3>
+          <p>Request whatever service you offer,<br>from branding to web design.</p>
+        </article>
+        <article>
+          <h3><span aria-hidden="true">♧</span> Receive</h3>
+          <p>Receive your design within<br>48 hours on average.</p>
+        </article>
+      </div>
+
+      <div class="pricing-grid">
+        <div class="pricing-left">
+          <article class="pricing-promo">
+            <span class="pricing-promo-status">Pause or cancel anytime</span>
+            <div class="pricing-promo-orb" aria-hidden="true"><i></i><b></b></div>
+            <p>Subscription design services<br>for brands who move fast.</p>
+            <span class="pricing-available"><i></i> Slots available</span>
+          </article>
+
+          <article class="pricing-hire">
+            <h3>Hire me today</h3>
+            <p>Skip the agency markup and work<br>directly with an experienced designer.</p>
+          </article>
+        </div>
+
+        <article class="pricing-plan pricing-monthly">
+          <h3>Unlimited Design</h3>
+          <p class="pricing-plan-copy"><strong>One flat monthly rate for unlimited design requests.</strong> Ideal for ongoing design requirements.</p>
+          <div class="pricing-price"><strong>₹8,000</strong><span>/ month</span></div>
+          <ul>
+            <li>No contracts or commitments</li>
+            <li>Pause or cancel anytime</li>
+            <li>Multiple brands</li>
+            <li>Unlimited requests</li>
+            <li>Avg 48 hour turnaround</li>
+            <li>Framer development</li>
+          </ul>
+          <div class="pricing-actions">
+            <a class="pricing-start" href="#contact"><span aria-hidden="true">▣</span> Get Started</a>
+            <span class="pricing-stripe">stripe</span>
+          </div>
+        </article>
+      </div>
+
+      <article class="pricing-project">
+        <div>
+          <h3>Single Project</h3>
+          <p>Comprehensive design services for any project scope.</p>
+          <p>Ideal for one-time design needs or individual tasks.</p>
+        </div>
+        <ul>
+          <li>Clearly defined scope</li>
+          <li>Fixed timeline</li>
+          <li>3 revision rounds</li>
+          <li>Milestone updates</li>
+        </ul>
+        <a href="#contact">▧ <span>Get quote</span></a>
+      </article>
+    </section>
+
+    <!-- QUICK ANSWERS -->
+    <section class="section faq-section" aria-labelledby="faq-title">
+      <div class="section-heading">
+        <div>
+          <p class="section-label"><i></i> QUICK ANSWERS</p>
+          <h2 id="faq-title">A few things<br><span>you might wonder.</span></h2>
+        </div>
+        <p class="heading-note">GOOD QUESTIONS, CLEAR ANSWERS</p>
+      </div>
+
+      <div class="faq-list">
+        <article class="faq-item">
+          <h3>
+            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-1">
+              <span><small>01</small> What kind of projects are you interested in?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+          </h3>
+          <div class="faq-answer" id="faq-answer-1" hidden>
+            <p>I'm interested in building thoughtful web interfaces, responsive websites and useful digital products while continuing to grow my skills.</p>
+          </div>
+        </article>
+
+        <article class="faq-item">
+          <h3>
+            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-2">
+              <span><small>02</small> What tools and technologies do you work with?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+          </h3>
+          <div class="faq-answer" id="faq-answer-2" hidden>
+            <p>My current toolkit includes HTML, CSS, JavaScript, Angular, Node.js, Express and PostgreSQL. I also enjoy exploring interface design and new creative tools.</p>
+          </div>
+        </article>
+
+        <article class="faq-item">
+          <h3>
+            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-3">
+              <span><small>03</small> Are you open to learning and collaboration?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+          </h3>
+          <div class="faq-answer" id="faq-answer-3" hidden>
+            <p>Yes. I'm open to learning opportunities, projects and collaboration. Send a note below and tell me what you're working on.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact-section" id="contact">
+
+      <div class="contact-copy">
+        <div class="contact-main">
+          <p class="section-label"><i></i> LET'S CONNECT</p>
+
+          <h2>HAVE A PROJECT<br><span>IN MIND?</span></h2>
+
+          <p>
+            Interested in collaborating, discussing ideas or building
+            something useful? Let's connect.
+          </p>
+
+          <a href="mailto:konandysh25@gmail.com" class="primary-button">
+            Get In Touch ↗
+          </a>
+        </div>
+
+        <div class="contact-details">
+          <div>
+            <span>✉</span>
+            <section>
+              <small>EMAIL</small>
+              <a href="mailto:konandysh25@gmail.com">konandysh25@gmail.com</a>
+            </section>
+          </div>
+
+          <div>
+            <span>⌖</span>
+            <section>
+              <small>LOCATION</small>
+              <p>India</p>
+            </section>
+          </div>
+
+          <div>
+            <span>◎</span>
+            <section>
+              <small>INTERESTED IN</small>
+              <p>Learning · Projects · Collaboration</p>
+            </section>
+          </div>
+        </div>
+      </div>
+
+      <form class="contact-form">
+        <p class="form-kicker">HAVE SOMETHING IN MIND?</p>
+        <h3>Send a message<span>.</span></h3>
+
+        <label for="contact-name">Your name</label>
+        <input id="contact-name" name="name" type="text" autocomplete="name" placeholder="How should I address you?" required>
+
+        <label for="contact-email">Email address</label>
+        <input id="contact-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+
+        <label for="contact-message">A little about it</label>
+        <textarea id="contact-message" name="message" rows="4" placeholder="Tell me what you're thinking..." required></textarea>
+
+        <button class="primary-button" type="submit">Prepare email <span aria-hidden="true">↗</span></button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <a href="#home" class="logo">N<span>.</span><small> NANDEESH</small></a>
+
+    <p>© 2026 R Nandeesh. Built with creativity.</p>
+
+    <div class="footer-links">
+      <a href="https://github.com/ak-nandysh-25" target="_blank">GitHub ↗</a>
+      <a href="https://www.linkedin.com/in/r-nandeesh/" target="_blank">LinkedIn ↗</a>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- FLOATING SPEAK TO ME BAR -->
+  <div class="speak-widget" aria-label="Quick contact">
+    <a href="#home" class="speak-profile" aria-label="Back to top">
+      <img src="assets/logo.jpeg" alt="Nandeesh">
+    </a>
+    <a href="#contact" class="speak-info">
+      <strong>Speak to me</strong>
+      <span>Email or get in touch</span>
+    </a>
+    <a href="#contact" class="speak-icon" aria-label="Go to contact form">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.8"/>
+        <path d="m4 7 8 6 8-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </a>
+    <a href="#contact" class="speak-icon speak-calendar" aria-label="Go to contact section">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <rect x="3" y="5" width="18" height="16" rx="3" stroke="currentColor" stroke-width="1.8"/>
+        <path d="M7 3v4M17 3v4M3 10h18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        <path d="M8 14h2M14 14h2M8 17h2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+      </svg>
+    </a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

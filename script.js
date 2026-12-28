@@ -349,9 +349,9 @@ if (targetCursor) {
       const tick = document.createElementNS(svgNamespace, "line");
 
       tick.setAttribute("x1", String(320 + Math.cos(angle) * innerRadius));
-      tick.setAttribute("y1", String(310 + Math.sin(angle) * innerRadius));
+      tick.setAttribute("y1", String(310 - Math.sin(angle) * innerRadius));
       tick.setAttribute("x2", String(320 + Math.cos(angle) * outerRadius));
-      tick.setAttribute("y2", String(310 + Math.sin(angle) * outerRadius));
+      tick.setAttribute("y2", String(310 - Math.sin(angle) * outerRadius));
       if (major) tick.classList.add("loader-tick-major");
       tickMarks.append(tick);
     }

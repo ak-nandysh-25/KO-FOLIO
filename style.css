@@ -143,8 +143,8 @@ button {
   position: fixed;
   inset: 0;
   z-index: 1050;
-  background: #f3f3ef;
-  color: #292722;
+  background: var(--bg);
+  color: var(--text);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -175,13 +175,13 @@ button {
   align-items: center;
   justify-content: space-between;
   padding: 0 2.5%;
-  color: #77736d;
+  color: var(--muted);
   font: 600 12px/1 "Space Grotesk", sans-serif;
   letter-spacing: .24em;
 }
 
 .loader-headings span:nth-child(2) {
-  color: #292722;
+  color: var(--text);
 }
 
 .loader-gauge {
@@ -217,11 +217,11 @@ button {
 }
 
 .loader-gauge-track {
-  stroke: #aaa49b;
+  stroke: var(--line);
 }
 
 .loader-gauge-progress {
-  stroke: #3b3028;
+  stroke: var(--accent);
   stroke-dasharray: 748;
   stroke-dashoffset: 748;
 }
@@ -251,11 +251,11 @@ button {
 }
 
 .loader-needle path {
-  fill: #292722;
+  fill: var(--text);
 }
 
 .loader-needle-tip {
-  fill: #292722;
+  fill: var(--text);
 }
 
 .loader-shadow {
@@ -264,11 +264,11 @@ button {
 }
 
 .loader-needle-hub {
-  fill: #292722;
+  fill: var(--text);
 }
 
 .loader-needle-core {
-  fill: #e9e8e3;
+  fill: var(--accent);
 }
 
 .loader-readout {
@@ -292,7 +292,7 @@ button {
 }
 
 .loader-percent {
-  color: #292722;
+  color: var(--accent);
   font-size: .36em;
   font-weight: 600;
 }
@@ -307,7 +307,7 @@ button {
 .loader-indicators span {
   width: 13px;
   height: 13px;
-  border: 2px solid #292722;
+  border: 2px solid var(--text);
   border-radius: 50%;
   background: var(--bg);
   box-shadow: inset 0 0 0 2px var(--bg);
@@ -332,7 +332,7 @@ button {
 
 @keyframes loader-indicator {
   0%, 100% { background-color: var(--bg); }
-  50% { background-color: #292722; }
+  50% { background-color: var(--accent); }
 }
 
 @media (max-width: 560px) {

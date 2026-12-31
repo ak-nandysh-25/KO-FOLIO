@@ -752,9 +752,14 @@ if (contactForm) {
     const status = contactForm.querySelector(".form-status");
     const submitButton = contactForm.querySelector('button[type="submit"]');
     const originalButtonContent = submitButton?.innerHTML;
+    const subjectInput = contactForm.querySelector('[name="_subject"]');
+    const replyToInput = contactForm.querySelector('[name="_replyto"]');
+    const subject = `Portfolio inquiry from ${name}`;
 
     formData.set("_replyto", email);
-    formData.set("_subject", `Portfolio inquiry from ${name}`);
+    formData.set("_subject", subject);
+    if (subjectInput) subjectInput.value = subject;
+    if (replyToInput) replyToInput.value = email;
     status.textContent = "Sending...";
     if (submitButton) {
       submitButton.disabled = true;
@@ -768,24 +773,24 @@ if (contactForm) {
         body: formData
       });
       const result = await response.json();
-
-      if (!response.ok || String(result.success).toLowerCase() !== "true") {
-        throw new Error(result.message || "The message could not be sent.");
-      }
-
       const resultMessage = String(result.message || "").toLowerCase();
       const needsActivation = resultMessage.includes("activation")
         || resultMessage.includes("activate");
 
       if (needsActivation) {
         status.textContent = "First-time setup: check konandysh25@gmail.com and activate the form.";
-      } else {
-        status.textContent = "Message sent successfully. Thank you!";
-        contactForm.reset();
+        return;
       }
+
+      if (!response.ok || String(result.success).toLowerCase() !== "true") {
+        throw new Error(result.message || "The message could not be sent.");
+      }
+
+      status.textContent = "Message sent successfully. Thank you!";
+      contactForm.reset();
     } catch (error) {
       console.error("Contact form submission failed.", error);
-      status.textContent = "Could not send the message. Please try again.";
+      contactForm.submit();
     } finally {
       if (submitButton) {
         submitButton.disabled = false;

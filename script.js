@@ -755,6 +755,8 @@ if (contactForm) {
     const subjectInput = contactForm.querySelector('[name="_subject"]');
     const replyToInput = contactForm.querySelector('[name="_replyto"]');
     const subject = `Portfolio inquiry from ${name}`;
+    const controller = new AbortController();
+    const requestTimeout = window.setTimeout(() => controller.abort(), 7000);
 
     formData.set("_replyto", email);
     formData.set("_subject", subject);
@@ -770,7 +772,8 @@ if (contactForm) {
       const response = await fetch("https://formsubmit.co/ajax/konandysh25@gmail.com", {
         method: "POST",
         headers: { Accept: "application/json" },
-        body: formData
+        body: formData,
+        signal: controller.signal
       });
       const result = await response.json();
       const resultMessage = String(result.message || "").toLowerCase();
@@ -792,6 +795,7 @@ if (contactForm) {
       console.error("Contact form submission failed.", error);
       contactForm.submit();
     } finally {
+      window.clearTimeout(requestTimeout);
       if (submitButton) {
         submitButton.disabled = false;
         submitButton.innerHTML = originalButtonContent || "Send message";

@@ -742,65 +742,19 @@ document.querySelectorAll(".faq-question").forEach(button => {
 const contactForm = document.querySelector(".contact-form");
 
 if (contactForm) {
-  contactForm.addEventListener("submit", async event => {
+  contactForm.addEventListener("submit", event => {
     event.preventDefault();
 
     const formData = new FormData(contactForm);
     const name = String(formData.get("name") || "").trim();
     const email = String(formData.get("email") || "").trim();
-    const message = String(formData.get("message") || "").trim();
-    const status = contactForm.querySelector(".form-status");
-    const submitButton = contactForm.querySelector('button[type="submit"]');
-    const originalButtonContent = submitButton?.innerHTML;
     const subjectInput = contactForm.querySelector('[name="_subject"]');
     const replyToInput = contactForm.querySelector('[name="_replyto"]');
     const subject = `Portfolio inquiry from ${name}`;
-    const controller = new AbortController();
-    const requestTimeout = window.setTimeout(() => controller.abort(), 7000);
 
-    formData.set("_replyto", email);
-    formData.set("_subject", subject);
     if (subjectInput) subjectInput.value = subject;
     if (replyToInput) replyToInput.value = email;
-    status.textContent = "Sending...";
-    if (submitButton) {
-      submitButton.disabled = true;
-      submitButton.textContent = "Sending...";
-    }
-
-    try {
-      const response = await fetch("https://formsubmit.co/ajax/konandysh25@gmail.com", {
-        method: "POST",
-        headers: { Accept: "application/json" },
-        body: formData,
-        signal: controller.signal
-      });
-      const result = await response.json();
-      const resultMessage = String(result.message || "").toLowerCase();
-      const needsActivation = resultMessage.includes("activation")
-        || resultMessage.includes("activate");
-
-      if (needsActivation) {
-        status.textContent = "First-time setup: check konandysh25@gmail.com and activate the form.";
-        return;
-      }
-
-      if (!response.ok || String(result.success).toLowerCase() !== "true") {
-        throw new Error(result.message || "The message could not be sent.");
-      }
-
-      status.textContent = "Message sent successfully. Thank you!";
-      contactForm.reset();
-    } catch (error) {
-      console.error("Contact form submission failed.", error);
-      contactForm.submit();
-    } finally {
-      window.clearTimeout(requestTimeout);
-      if (submitButton) {
-        submitButton.disabled = false;
-        submitButton.innerHTML = originalButtonContent || "Send message";
-      }
-    }
+    contactForm.submit();
   });
 }
 

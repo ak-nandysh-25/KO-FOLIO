@@ -748,13 +748,13 @@ if (contactForm) {
     const formData = new FormData(contactForm);
     const name = String(formData.get("name") || "").trim();
     const email = String(formData.get("email") || "").trim();
-    const subjectInput = contactForm.querySelector('[name="_subject"]');
-    const replyToInput = contactForm.querySelector('[name="_replyto"]');
-    const subject = `Portfolio inquiry from ${name}`;
+    const message = String(formData.get("message") || "").trim();
+    const subject = encodeURIComponent(`Portfolio inquiry from ${name}`);
+    const body = encodeURIComponent(`Hi Nandeesh,\n\n${message}\n\nFrom: ${name}\nEmail: ${email}`);
+    const status = contactForm.querySelector(".form-status");
 
-    if (subjectInput) subjectInput.value = subject;
-    if (replyToInput) replyToInput.value = email;
-    contactForm.submit();
+    status.textContent = "Opening your email app...";
+    window.location.href = `mailto:konandysh25@gmail.com?subject=${subject}&body=${body}`;
   });
 }
 

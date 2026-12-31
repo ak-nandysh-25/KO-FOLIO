@@ -738,28 +738,60 @@ document.querySelectorAll(".faq-question").forEach(button => {
   });
 });
 
-// MAILTO CONTACT FORM
+// CONTACT FORM
 const contactForm = document.querySelector(".contact-form");
 
 if (contactForm) {
-  contactForm.addEventListener("submit", event => {
+  contactForm.addEventListener("submit", async event => {
     event.preventDefault();
 
     const formData = new FormData(contactForm);
     const name = String(formData.get("name") || "").trim();
     const email = String(formData.get("email") || "").trim();
     const message = String(formData.get("message") || "").trim();
-    const subject = encodeURIComponent(`Portfolio inquiry from ${name}`);
-    const body = encodeURIComponent(`Hi Nandeesh,\n\n${message}\n\n${name}\n${email}`);
-    const emailLink = document.createElement("a");
     const status = contactForm.querySelector(".form-status");
+    const submitButton = contactForm.querySelector('button[type="submit"]');
+    const originalButtonContent = submitButton?.innerHTML;
 
-    emailLink.href = `mailto:konandysh25@gmail.com?subject=${subject}&body=${body}`;
-    emailLink.textContent = "Open your email app";
-    status.replaceChildren(
-      document.createTextNode("Your message is ready. "),
-      emailLink
-    );
+    formData.set("_replyto", email);
+    formData.set("_subject", `Portfolio inquiry from ${name}`);
+    status.textContent = "Sending...";
+    if (submitButton) {
+      submitButton.disabled = true;
+      submitButton.textContent = "Sending...";
+    }
+
+    try {
+      const response = await fetch("https://formsubmit.co/ajax/konandysh25@gmail.com", {
+        method: "POST",
+        headers: { Accept: "application/json" },
+        body: formData
+      });
+      const result = await response.json();
+
+      if (!response.ok || String(result.success).toLowerCase() !== "true") {
+        throw new Error(result.message || "The message could not be sent.");
+      }
+
+      const resultMessage = String(result.message || "").toLowerCase();
+      const needsActivation = resultMessage.includes("activation")
+        || resultMessage.includes("activate");
+
+      if (needsActivation) {
+        status.textContent = "First-time setup: check konandysh25@gmail.com and activate the form.";
+      } else {
+        status.textContent = "Message sent successfully. Thank you!";
+        contactForm.reset();
+      }
+    } catch (error) {
+      console.error("Contact form submission failed.", error);
+      status.textContent = "Could not send the message. Please try again.";
+    } finally {
+      if (submitButton) {
+        submitButton.disabled = false;
+        submitButton.innerHTML = originalButtonContent || "Send message";
+      }
+    }
   });
 }
 
